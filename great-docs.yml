@@ -125,3 +125,8 @@ skill:
       use: "pl.col(\"emb\").umap.knn(k=15)"
     - need: "UMAP on a precomputed kNN graph"
       use: "polars_umap.umap_from_knn(\"indices\", \"distances\")"
+
+# Cloudflare Web Analytics
+include_in_header:
+  - text: |
+      <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "dd1db00dcad3481a9186ee5748cbbcb4"}'></script>
